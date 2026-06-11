@@ -1,0 +1,71 @@
+{
+  "products": [
+    {
+      "id": "2",
+      "name": "Adidas Ultraboost 5 hehehe",
+      "category": "Electronics",
+      "offerPrice": 899,
+      "image": "https://raw.githubusercontent.com/prebuiltui/prebuiltui/main/assets/card/productImage2.png"
+    },
+    {
+      "id": "3",
+      "name": "Puma Running X",
+      "category": "Shoes",
+      "offerPrice": 799,
+      "image": "https://raw.githubusercontent.com/prebuiltui/prebuiltui/main/assets/card/productImage3.png"
+    },
+    {
+      "id": "4",
+      "name": "Nike Sports Hoodie",
+      "category": "Clothing",
+      "offerPrice": 599,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"
+    },
+    {
+      "id": "5",
+      "name": "Adidas Training T-Shirt",
+      "category": "Clothing",
+      "offerPrice": 299,
+      "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f"
+    },
+    {
+      "id": "6",
+      "name": "Apple Watch Series 9",
+      "category": "Electronics",
+      "offerPrice": 1299,
+      "image": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d"
+    },
+    {
+      "id": "7",
+      "name": "Sony WH-1000XM5",
+      "category": "Electronics",
+      "offerPrice": 1499,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+    },
+    {
+      "id": "Vcw_IIO4_hw"
+    },
+    {
+      "name": "Trần Hữu Tiến Minh",
+      "category": "Electronics",
+      "offerPrice": "123",
+      "image": "sdvfhgjhkjlk;",
+      "id": "yTnDTOD_DMs"
+    },
+    {
+      "name": "Trần Hữu Tiến Minh",
+      "category": "Fashion",
+      "offerPrice": "123",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+      "id": "IYVjqq1PpJk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json",
+  "users": [
+    {
+      "email": "admin@gmail.com",
+      "password": "$2a$10$y4HWfyDBJhWlJzzfOdnjMO3C5x1mkLGUWp6DLDXNZ4qAkOrXIfn5.",
+      "id": 1
+    }
+  ]
+}
